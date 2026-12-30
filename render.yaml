@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: hafiz-g-bot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SESSION_ID
+        sync: false
+      - key: SUDO
+        sync: false
+      - key: PHONE_NUMBER
+        sync: false
+      - key: BOT_NAME
+        sync: false
+      - key: PREFIX
+        sync: false
+      - key: ALWAYS_ONLINE
+        sync: false
+      - key: AUTO_STATUS_SEEN
+        sync: false
+      - key: AUTO_STATUS_REACT
+        sync: false
+      - key: STATUS_REACT_EMOJI
+        sync: false
+      - key: ANTI_DELETE
+        sync: false
+      - key: ANTI_DELETE_STATUS
+        sync: false
+      - key: AUTO_REACT
+        sync: false
+      - key: AUTO_READ_MESSAGES
+        sync: false
+      - key: AUTO_CALL_REJECT
+        sync: false
+      - key: CALL_REJECT_MESSAGE
+        sync: false
+      - key: REMOVEBG_API_KEY
+        sync: false
+      - key: SPOTIFY_API_KEY
+        sync: false
