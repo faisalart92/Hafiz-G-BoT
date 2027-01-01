@@ -1,12 +1,12 @@
-FROM node:20-slim
+FROM node:22-slim
 ENV DENO_INSTALL=/usr/local
 ENV PATH="/usr/local/bin:${PATH}"
-RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-pip ffmpeg curl unzip ca-certificates \
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates curl unzip \
     && curl -fsSL https://deno.land/install.sh | sh \
-    && pip3 install --break-system-packages -U "yt-dlp[default,curl-cffi]" \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY package*.json ./
-RUN npm install --omit=dev
+RUN npm install --omit=dev --no-audit --no-fund
 COPY . .
 CMD ["npm", "start"]
