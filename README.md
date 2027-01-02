@@ -8,7 +8,7 @@
 
 </div>
 
-HAFIZ G BOT is a rebranded build of the supplied TECH-GOD project. It retains the existing WhatsApp bot code and its available command modules; this package does not claim that every command has been independently tested.
+HAFIZ G BOT is a premium WhatsApp assistant built from an existing WhatsApp bot codebase. It retains the available command modules; this package does not claim that every command has been independently tested.
 
 ## Features present in the supplied project
 
