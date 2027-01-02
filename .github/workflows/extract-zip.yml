@@ -15,9 +15,18 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Extract project files
+      - name: Check for uploaded ZIP
+        id: zip
         run: |
-          test -f HAFIZ-G-BOT-PREMIUM.zip
+          if [ -f HAFIZ-G-BOT-PREMIUM.zip ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "No HAFIZ-G-BOT-PREMIUM.zip in repository root; extraction is not needed."
+          fi
+      - name: Extract project files
+        if: steps.zip.outputs.found == 'true'
+        run: |
           mkdir -p _zip_extract
           unzip -q HAFIZ-G-BOT-PREMIUM.zip -d _zip_extract
           if [ -d "_zip_extract/HAFIZ-G-BOT" ]; then
@@ -27,6 +36,7 @@ jobs:
           fi
           rm -rf _zip_extract
       - name: Commit extracted files
+        if: steps.zip.outputs.found == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
