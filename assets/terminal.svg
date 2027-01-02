@@ -4,7 +4,7 @@
 <circle cx="30" cy="21" r="8" fill="#ff5f56"/><circle cx="58" cy="21" r="8" fill="#ffbd2e"/><circle cx="86" cy="21" r="8" fill="#27c93f"/>
 <text x="500" y="27" text-anchor="middle" font-family="monospace" font-size="16" fill="#8b949e">root@hafizgbot: ~/HAFIZ G BOT</text>
 <g font-family="monospace" font-size="24">
-<text x="40" y="95" fill="#00ff41">root@hafizgbot:~# ./tech-god --start</text>
+<text x="40" y="95" fill="#00ff41">root@hafizgbot:~# ./hafiz-g-bot --start</text>
 <text x="40" y="150" font-size="52" font-weight="bold" fill="#00ff41">⚡ HAFIZ G BOT ⚡</text>
 <text x="40" y="200" fill="#25D366">HAFIZ G BOT • PREMIUM WHATSAPP ASSISTANT</text>
 <text x="40" y="250" fill="#8b949e">[<tspan fill="#00ff41">OK</tspan>] Bot online. Send .menu on WhatsApp</text>
